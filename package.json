@@ -1,0 +1,16 @@
+{
+  "name": "mcp-oauth-gateway",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 24 OAuth 2.1 PKCE S256 + HMAC JWT bearer validation and per-tool scope gateway for MCP JSON-RPC endpoints.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["mcp", "oauth2", "pkce", "jwt", "security", "rbac", "nodejs"],
+  "author": "Kishore K <kishorek1127@gmail.com>",
+  "license": "MIT"
+}
